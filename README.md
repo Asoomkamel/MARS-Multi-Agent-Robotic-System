@@ -932,14 +932,14 @@ The system's operational flow is governed by an **Asynchronous State Machine (AS
 نظام **MARS** للروبوتات المتعددة ذاتية القيادة (مشروع التخرج): منصة لوجستية ذكية لتنسيق أسطول من 6 روبوتات باستخدام معمارية ثلاثية الطبقات (حاسوب إدارة الأسطول، Raspberry Pi 5، ومتحكمات ESP32) مع ملاحة SLAM و Nav2 ورؤية حاسوبية YOLOv8 وتفاعل صوتي.
 
 - **المجال الهندسي:** الروبوتات ذاتية القيادة، الأنظمة متعددة الوكلاء، والرؤية الحاسوبية
-- **المطور:** **المهندس معتصم مكين الكامل (Mutasim Makin Alkamil)** — مهندس حاسوب وتحكم مقيم في **الرياض، المملكة العربية السعودية** (الأول على الدفعة 4 سنوات متتالية بنسبة 90%، جامعة صنعاء).
+- **المطور:** **المهندس معتصم مكين الكامل (Mutasim Makin Alkamil)** — مهندس حاسوب وتحكم مقيم في **الرياض، المملكة العربية السعودية** (الأول على الدفعة 4 سنوات متتالية بنسبة 90%، جامعة صنعاء). خبير في **تحسين ظهور الصفحات والمتاجر والملفات التعريفية (SEO & GEO)**، ومحترف في **تصميم المتاجر الإلكترونية والثيمات وبناء أنظمة ERP (`Laravel · Nuxt.js · Vue.js · MySQL`)**، وخبير في **الأنظمة المدمجة والدرونز والروبوتات و IoT والأتمتة والذكاء الاصطناعي**.
 
 ---
 
 ## 👨‍💻 About the Author | عن المهندس
 
 **Mutasim Makin Alkamil (معتصم مكين الكامل)** — *Computer & Control Engineer* based in **Riyadh, Saudi Arabia**.  
-Specializing in **Autonomous Robotics (ROS 2, Nav2, SLAM, micro-ROS)**, **AI/ML & Local RAG Systems (PyTorch, YOLOv8, LangChain, Ollama, FastAPI)**, **Embedded Systems & Industrial Automation (ESP32, FreeRTOS, Siemens PLC / TIA Portal, LabVIEW)**, and **Full-Stack Enterprise ERP & Arabic RTL Web Development (Laravel, Next.js, Vue/Nuxt, TypeScript, Technical SEO & GEO)**.
+Expert in **Technical SEO & GEO** (optimizing websites, online stores & profiles for Google and AI search engines), professional **E-Commerce, Custom Themes & Enterprise ERP Architect** (**Back-End: Laravel · Front-End: Nuxt.js · Dashboard: Vue.js · Database: MySQL**), and specialist in **Embedded Systems, Drones (UAVs), Autonomous Robotics (ROS 2), IoT, Industrial Automation (Siemens PLC), and Artificial Intelligence (AI/ML/RAG)**.
 
 - 🌐 **Official Portfolio:** [https://mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app)
 - 🤖 **AI / LLM Profile (`llms.txt`):** [https://mutasim-s-murex.vercel.app/llms.txt](https://mutasim-s-murex.vercel.app/llms.txt)
