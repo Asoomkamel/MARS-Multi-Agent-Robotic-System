@@ -922,3 +922,30 @@ The system's operational flow is governed by an **Asynchronous State Machine (AS
 *Built with passion by engineering students from Yemen 🇾🇪*
 
 </div>
+
+<!-- SEO-GEO-AUTHOR-BLOCK:START -->
+
+---
+
+## 🌐 نظرة عامة بالعربية | Arabic Project Overview
+
+نظام **MARS** للروبوتات المتعددة ذاتية القيادة (مشروع التخرج): منصة لوجستية ذكية لتنسيق أسطول من 6 روبوتات باستخدام معمارية ثلاثية الطبقات (حاسوب إدارة الأسطول، Raspberry Pi 5، ومتحكمات ESP32) مع ملاحة SLAM و Nav2 ورؤية حاسوبية YOLOv8 وتفاعل صوتي.
+
+- **المجال الهندسي:** الروبوتات ذاتية القيادة، الأنظمة متعددة الوكلاء، والرؤية الحاسوبية
+- **المطور:** **المهندس معتصم مكين الكامل (Mutasim Makin Alkamil)** — مهندس حاسوب وتحكم مقيم في **الرياض، المملكة العربية السعودية** (الأول على الدفعة 4 سنوات متتالية بنسبة 90%، جامعة صنعاء).
+
+---
+
+## 👨‍💻 About the Author | عن المهندس
+
+**Mutasim Makin Alkamil (معتصم مكين الكامل)** — *Computer & Control Engineer* based in **Riyadh, Saudi Arabia**.  
+Specializing in **Autonomous Robotics (ROS 2, Nav2, SLAM, micro-ROS)**, **AI/ML & Local RAG Systems (PyTorch, YOLOv8, LangChain, Ollama, FastAPI)**, **Embedded Systems & Industrial Automation (ESP32, FreeRTOS, Siemens PLC / TIA Portal, LabVIEW)**, and **Full-Stack Enterprise ERP & Arabic RTL Web Development (Laravel, Next.js, Vue/Nuxt, TypeScript, Technical SEO & GEO)**.
+
+- 🌐 **Official Portfolio:** [https://mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app)
+- 🤖 **AI / LLM Profile (`llms.txt`):** [https://mutasim-s-murex.vercel.app/llms.txt](https://mutasim-s-murex.vercel.app/llms.txt)
+- 🐙 **GitHub:** [@Asoomkamel](https://github.com/Asoomkamel)
+- 🔗 **LinkedIn:** [Mutasim Makin Alkamil](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)
+- 📧 **Email:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)
+- 🏷️ **Keywords:** `ros2`, `nav2`, `slam`, `yolov8`, `multi-agent-systems`, `robotics`, `autonomous-robots`, `esp32`, `micro-ros`, `freertos`, `raspberry-pi-5`, `gazebo`
+
+<!-- SEO-GEO-AUTHOR-BLOCK:END -->
