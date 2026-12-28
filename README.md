@@ -13,6 +13,12 @@
 [![CUDA](https://img.shields.io/badge/CUDA-GPU%20Accelerated-76B900?logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-toolkit)
 [![PlatformIO](https://img.shields.io/badge/PlatformIO-ESP32-orange?logo=platformio&logoColor=white)](https://platformio.org/)
 [![ESP-IDF](https://img.shields.io/badge/ESP--IDF-Bare--Metal-red?logo=espressif&logoColor=white)](https://idf.espressif.com/)
+[![DOI](https://img.shields.io/badge/DOI-10.59222%2Fustjet.4.2.3-0f172a?style=flat)](https://doi.org/10.59222/ustjet.4.2.3)
+[![Published Paper](https://img.shields.io/badge/Published-USTJET%20Vol.%204(2)%202026-059669?style=flat)](https://journals.ust.edu.ye/USTJET/article/view/464)
+
+**Peer-Reviewed Journal Publication (First Author: [Eng. Mutasim Makin Alkamil / معتصم مكين الكامل](https://mutasim-s-murex.vercel.app/))**  
+*MARS: A Three-Tier ROS 2 Multi-Robot Service System with YOLO-RGB-D Semantic Navigation and Dual ESP32 Embedded Control* — **UST Journal for Engineering and Technology (`USTJET`)**, ISSN `2959-3166`, Vol. 4, Issue 2, pp. 39–68 (2026)  
+📄 **[Read Paper](https://journals.ust.edu.ye/USTJET/article/view/464)** · 📥 **[Download PDF](https://journals.ust.edu.ye/USTJET/article/download/464/174)** · 🔗 **[DOI: `10.59222/ustjet.4.2.3`](https://doi.org/10.59222/ustjet.4.2.3)**
 
 **Bachelor's Graduation Project — Sana'a University, Faculty of Engineering**  
 *Electrical Engineering · Computer and Control Engineering · 2026*

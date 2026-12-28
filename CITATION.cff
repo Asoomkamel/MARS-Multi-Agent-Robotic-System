@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use MARS or reference our three-tier ROS 2 multi-robot architecture, please cite our peer-reviewed USTJET paper."
+type: software
+title: "MARS: A Three-Tier ROS 2 Multi-Robot Service System with YOLO-RGB-D Semantic Navigation and Dual ESP32 Embedded Control"
+authors:
+  - family-names: "Al-Kamil"
+    given-names: "Mutasim Makin"
+    affiliation: "Sana'a University"
+    website: "https://mutasim-s-murex.vercel.app/"
+  - family-names: "Asaad"
+    given-names: "Abdulraqib Abdo"
+    affiliation: "Sana'a University"
+repository-code: "https://github.com/Asoomkamel/MARS-Multi-Agent-Robotic-System"
+url: "https://journals.ust.edu.ye/USTJET/article/view/464"
+doi: "10.59222/ustjet.4.2.3"
+date-released: "2026-12-26"
+preferred-citation:
+  type: article
+  title: "MARS: A Three-Tier ROS 2 Multi-Robot Service System with YOLO-RGB-D Semantic Navigation and Dual ESP32 Embedded Control"
+  authors:
+    - family-names: "Al-Kamil"
+      given-names: "Mutasim Makin"
+    - family-names: "Asaad"
+      given-names: "Abdulraqib Abdo"
+  journal: "University of Science and Technology Journal for Engineering and Technology"
+  volume: 4
+  issue: 2
+  start: 39
+  end: 68
+  year: 2026
+  issn: "2959-3166"
+  doi: "10.59222/ustjet.4.2.3"
+  url: "https://journals.ust.edu.ye/USTJET/article/view/464"
